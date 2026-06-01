@@ -53,6 +53,7 @@ public class Main {
 			}
 			System.out.println("----------------------------------------------------------");
 			System.out.println(Measures.getMeasure(nc1) + " to " + Measures.getMeasure(nc2));
+			// implantar um metódo para verificar se o que o usuário quer é realmente correto.
 			System.out.print(Measures.getMeasure(nc1) + ": " );
 			double value = sc.nextDouble();
 			System.out.println();
@@ -63,7 +64,8 @@ public class Main {
 		else {
 			System.out.println("Invalid");
 		}
-
+		
+		sc.close();
 	}
 
 }
